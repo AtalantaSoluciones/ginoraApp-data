@@ -15,7 +15,7 @@
 
 ## 2. Wireframes provistos
 
-En `../03_diseno/mockups/`:
+En `../../03_diseno/ciclo-01/mockups/`:
 
 - **`wireframe_principal.jpg`** — pantalla principal: campo Carnet arriba a la izquierda, "Paciente: Apellido y Nombre", botones "Nueva nota" y "Buscar Nota", bloque grande de texto, panel derecho "Paciente" con foto y botones Editar/Eliminar, botón "Historial", barra inferior con "▶ Guardar nota".
 - **`wireframe_usuarios.jpg`** — lista "Usuarios" con filtros Carnet/Apellido/Nombre, grilla con encabezado naranja y botón "▶" para abrir el paciente.

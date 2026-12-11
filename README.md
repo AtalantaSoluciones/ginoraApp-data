@@ -7,14 +7,16 @@ Documentación del proyecto **Ginora** — aplicación de escritorio Windows (C#
 
 ## Estructura
 
+Cada fase contiene una carpeta por ciclo (`ciclo-01`, `ciclo-02`, …) con sus documentos `DOC-XX-Ciclo-N`.
+
 ```
 doc/
-├── 00_hackaton/       Fundación: brief, wireframes, padrón real
-├── 01_requisitos/     Informe descriptivo, idea original, RF y RNF
-├── 02_analisis/       Análisis del padrón Palm + decisiones técnicas
-├── 03_diseno/         Arquitectura, pantallas, datos, diseño, tecnologías (+ mockups/)
-├── 04_implementacion/ Estado de fase del ciclo y deuda
-└── 05_pruebas/        Casos de prueba (automáticos y manuales)
+├── 00_base/ciclo-01/         Fundación: brief, wireframes, padrón real
+├── 01_requisitos/ciclo-01/   Informe descriptivo, idea original, RF y RNF
+├── 02_analisis/ciclo-01/     Análisis del padrón Palm + decisiones técnicas
+├── 03_diseno/ciclo-01/       Arquitectura, pantallas, datos, diseño, tecnologías (+ mockups/)
+├── 04_implementacion/ciclo-01/  Estado de fase del ciclo y deuda
+└── 05_pruebas/ciclo-01/      Casos de prueba (automáticos y manuales)
 ```
 
 ## Índice de documentos — Ciclo 1

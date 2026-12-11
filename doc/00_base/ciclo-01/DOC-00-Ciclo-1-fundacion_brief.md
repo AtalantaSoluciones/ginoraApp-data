@@ -6,7 +6,7 @@
 **Fecha:** 11 de diciembre de 2026
 **Estado:** Borrador
 **Equipo:** José Manuel Fernández
-**Bases:** prompt inicial del proyecto, wireframes en `../03_diseno/mockups/`, plantilla real `contactos_palm_z22.xlsx`.
+**Bases:** prompt inicial del proyecto, wireframes en `../../03_diseno/ciclo-01/mockups/`, plantilla real `contactos_palm_z22.xlsx`.
 
 ---
 
@@ -47,4 +47,4 @@ El detalle funcional queda en DOC-01B y el técnico en DOC-03*.
 ## 4. Artefactos heredados
 
 - `contactos_palm_z22.xlsx` — padrón real: 13.408 filas → 13.228 pacientes importados (ver DOC-02).
-- `mockups/wireframe_principal.jpg`, `mockups/wireframe_usuarios.jpg` — wireframes originales del médico.
+- `mockups/wireframe_principal.jpg`, `mockups/wireframe_usuarios.jpg` (en `../../03_diseno/ciclo-01/mockups/`) — wireframes originales del médico.
